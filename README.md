@@ -4,13 +4,13 @@ Official DePIN CLI implementation of the AIOZ Network.
 
 ## What is AIOZ DePIN CLI?
 
-AIOZ DePIN CLI is a command-line appilcation that connects your machine to the AIOZ DePIN network, contribute storage, bandwidth, and compute, and be rewarded in AIOZ tokens for that contribution.
+AIOZ DePIN CLI is a command-line application that connects your machine to the AIOZ DePIN network, contribute storage, bandwidth, and compute, and be rewarded in AIOZ tokens for that contribution.
 
 ## Requirements
 
 - Windows 10 version 22H2 64-bit or above
 - Ubuntu 14.04 64-bit or above
-- macOS Catalina version 10.15 or above
+- macOS Ventura version 13.0 or above
 
 ## Getting started
 
@@ -19,8 +19,8 @@ AIOZ DePIN CLI is a command-line appilcation that connects your machine to the A
 Download and extract the latest AIOZ DePIN CLI. The scripts below are written for Windows PowerShell.
 
 ```shell
-curl.exe -LO https://github.com/AIOZNetwork/aioz-depin-cli/releases/download/v1.2.6/aioz-depin-windows-amd64-1.2.6.zip
-Expand-Archive -Path aioz-depin-windows-amd64-1.2.6.zip -DestinationPath .
+curl.exe -LO https://github.com/AIOZNetwork/aioz-depin-cli/releases/download/v1.2.7/aioz-depin-windows-amd64-1.2.7.zip
+Expand-Archive -Path aioz-depin-windows-amd64-1.2.7.zip -DestinationPath .
 ren aioz-depin-cli-windows-amd64.exe aioz-depin-cli.exe
 ```
 
@@ -83,24 +83,24 @@ Download the latest AIOZ DePIN CLI
 For macOS - ARM64
 
 ```shell
-curl -LO https://github.com/AIOZNetwork/aioz-depin-cli/releases/download/v1.2.6/aioz-depin-darwin-arm64-1.2.6.tar.gz
-tar -xzf aioz-depin-darwin-arm64-1.2.6.tar.gz
+curl -LO https://github.com/AIOZNetwork/aioz-depin-cli/releases/download/v1.2.7/aioz-depin-darwin-arm64-1.2.7.tar.gz
+tar -xzf aioz-depin-darwin-arm64-1.2.7.tar.gz
 mv aioz-depin-cli-darwin-arm64 aioz-depin-cli
 ```
 
 For macOS - x86_64
 
 ```shell
-curl -LO https://github.com/AIOZNetwork/aioz-depin-cli/releases/download/v1.2.6/aioz-depin-darwin-x86_64-1.2.6.tar.gz
-tar -xzf aioz-depin-darwin-x86_64-1.2.6.tar.gz
+curl -LO https://github.com/AIOZNetwork/aioz-depin-cli/releases/download/v1.2.7/aioz-depin-darwin-x86_64-1.2.7.tar.gz
+tar -xzf aioz-depin-darwin-x86_64-1.2.7.tar.gz
 mv aioz-depin-cli-darwin-amd64 aioz-depin-cli
 ```
 
 For Linux
 
 ```shell
-curl -LO https://github.com/AIOZNetwork/aioz-depin-cli/releases/download/v1.2.6/aioz-depin-linux-amd64-1.2.6.tar.gz
-tar -xzf aioz-depin-linux-amd64-1.2.6.tar.gz
+curl -LO https://github.com/AIOZNetwork/aioz-depin-cli/releases/download/v1.2.7/aioz-depin-linux-amd64-1.2.7.tar.gz
+tar -xzf aioz-depin-linux-amd64-1.2.7.tar.gz
 mv aioz-depin-cli-linux-amd64 aioz-depin-cli
 ```
 
@@ -201,7 +201,7 @@ For macOS and Linux
 ./aioz-depin-cli storage limit 1000 --priv-key-file privkey.json
 ```
 
-Note: This command allow you to adjust the total storage limit in GB. (You can not set storage limit lower the storage size that has already been used)
+Note: This command allows you to adjust the total storage limit in GB. (You cannot set the storage limit lower than the storage size that has already been used.)
 
 ### View reward
 
@@ -306,14 +306,16 @@ Response
 For Windows
 
 ```shell
-.\aioz-depin-cli.exe keytool recover "rain wing olive skate effort present long myself combine ... glide absent spider effort attitude enemy mouse" --save-priv-key privkey.json
+.\aioz-depin-cli.exe keytool recover --save-priv-key privkey.json
 ```
 
 For macOS and Linux
 
 ```shell
-./aioz-depin-cli keytool recover "rain wing olive skate effort present long myself combine ... glide absent spider effort attitude enemy mouse" --save-priv-key privkey.json
+./aioz-depin-cli keytool recover --save-priv-key privkey.json
 ```
+
+You will be prompted interactively to enter your mnemonic phrase (and an optional encryption password).
 
 `--save-priv-key` writes the private key to file.
 
